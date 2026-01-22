@@ -48,7 +48,7 @@ export default function ProfileView({
   const config = profileConfig[profileType];
 
   return (
-    <div className="max-w-4xl mx-auto p-6 pt-28">
+    <div className="max-w-4xl mx-auto p-6 pt-16">
       {/* Profile Header */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
