@@ -23,8 +23,8 @@ export default function Navigation({ currentView = 'home', onNavigate }: Navigat
       animate={{ y: 0, opacity: 1 }}
       className="fixed top-0 left-0 right-0 z-40"
     >
-      <div className="glass-card mx-4 mt-4 rounded-2xl">
-        <div className="flex items-center justify-between px-6 py-4">
+      <div className="glass-card mx-4 mt-3 rounded-xl">
+        <div className="flex items-center justify-between px-4 py-2.5">
           {/* Logo */}
           <button 
             onClick={() => onNavigate?.('home')}
