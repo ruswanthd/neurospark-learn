@@ -63,7 +63,7 @@ Understanding and embracing neurodiversity can lead to more inclusive educationa
   };
 
   return (
-    <div className="max-w-4xl mx-auto p-6 pt-28">
+    <div className="max-w-4xl mx-auto p-6 pt-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}

@@ -23,29 +23,29 @@ export default function Navigation({ currentView = 'home', onNavigate }: Navigat
       animate={{ y: 0, opacity: 1 }}
       className="fixed top-0 left-0 right-0 z-40"
     >
-      <div className="glass-card mx-4 mt-3 rounded-xl">
-        <div className="flex items-center justify-between px-4 py-2.5">
+      <div className="glass-card mx-3 mt-2 rounded-lg">
+        <div className="flex items-center justify-between px-3 py-1.5">
           {/* Logo */}
           <button 
             onClick={() => onNavigate?.('home')}
-            className="flex items-center gap-3 group"
+            className="flex items-center gap-2 group"
           >
-            <div className="w-10 h-10 rounded-xl gradient-neural flex items-center justify-center group-hover:scale-110 transition-transform">
-              <Brain className="w-6 h-6 text-white" />
+            <div className="w-7 h-7 rounded-lg gradient-neural flex items-center justify-center group-hover:scale-110 transition-transform">
+              <Brain className="w-4 h-4 text-white" />
             </div>
-            <span className="font-display font-bold text-xl gradient-text-neural">
+            <span className="font-display font-bold text-base gradient-text-neural">
               NeuroLearn
             </span>
           </button>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-2">
+          <nav className="hidden md:flex items-center gap-1">
             {navItems.map((item) => (
               <button
                 key={item.id}
                 onClick={() => onNavigate?.(item.id)}
                 className={cn(
-                  "flex items-center gap-2 px-4 py-2 rounded-xl transition-all duration-300",
+                  "flex items-center gap-1.5 px-2.5 py-1 rounded-md transition-all duration-300 text-xs",
                   currentView === item.id
                     ? item.color === 'cyan'
                       ? 'bg-neural-cyan/20 text-neural-cyan'
@@ -55,8 +55,8 @@ export default function Navigation({ currentView = 'home', onNavigate }: Navigat
                     : 'text-muted-foreground hover:text-foreground hover:bg-white/5'
                 )}
               >
-                <item.icon className="w-4 h-4" />
-                <span className="font-medium text-sm">{item.label}</span>
+                <item.icon className="w-3.5 h-3.5" />
+                <span className="font-medium">{item.label}</span>
               </button>
             ))}
           </nav>

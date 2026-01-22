@@ -78,7 +78,7 @@ export default function FocusEngine() {
   const progress = tasks.length > 0 ? (completedTasks.length / tasks.length) * 100 : 0;
 
   return (
-    <div className="max-w-4xl mx-auto p-6 pt-28">
+    <div className="max-w-4xl mx-auto p-6 pt-16">
       {/* Stats Bar */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
